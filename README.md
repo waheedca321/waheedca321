@@ -4,6 +4,7 @@
 
 I build deterministic financial reconciliation pipelines, month-end close gates, and automated cloud-accounting workflows that bring high-volume bank, payment-gateway, and General Ledger books cleanly to `$0.00` variance.
 
+- **Live Interactive Demo:** [waheedca321.github.io](https://waheedca321.github.io/)
 - **LinkedIn:** [linkedin.com/in/waheed-ahmad-finance](https://www.linkedin.com/in/waheed-ahmad-finance/)
 - **Focus Areas:** QuickBooks Online (QBO), Xero, Multi-Currency Close, Bank & Stripe Clearing, IFRS / US GAAP Reporting, Python & Excel Power Query Automation
 
